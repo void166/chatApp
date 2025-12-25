@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",                   // JS version гаргах
+    "module": "CommonJS",                 // Node.js-тэй тохирох
+    "rootDir": "./src",                   // source кодны folder
+    "outDir": "./dist",                   // transpile-ээр гарах folder
+    "strict": true,                       // strict type checking
+    "esModuleInterop": true,              // import/export нийцүүлэх
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist"]
+}
